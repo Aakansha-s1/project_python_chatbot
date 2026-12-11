@@ -1,35 +1,122 @@
-# Personal Python Question-Answering Chatbot
+# 🐍 Personal Python Question-Answering Chatbot
 
-A small NLP-based chatbot that answers beginner Python questions from a predefined knowledge base.
+## Project Overview
+
+The Personal Python Question-Answering Chatbot is an NLP-based chatbot developed using Python. It helps users get answers to common Python programming questions through an interactive web-based dashboard.
+
+The chatbot uses Natural Language Processing (NLP) techniques to understand user queries and retrieve the most relevant answers from a predefined Python knowledge base.
+
+## Live Demo
+ **Try the Chatbot Here:**
+
+[Click Here to Open Live Chatbot](https://projectpythonchatbot-mpefkxyr4t9p4y83jdsxkd.streamlit.app/)
 
 ## Features
-- Natural-language question input
-- TF-IDF vectorization and cosine-similarity matching
-- Displays the closest answer from the knowledge base
-- Friendly fallback when it cannot find a confident match
-- Streamlit interface
 
-## Setup
+- Interactive chatbot dashboard using Streamlit.
+- Answers questions related to Python programming.
+- NLP-based question matching.
+- TF-IDF vectorization for text processing.
+- Cosine Similarity to find the closest matching question.
+- Predefined Python programming knowledge base.
+- User-friendly chat interface.
+- Fallback response for unmatched questions.
+
+## Technologies Used
+
+- Python
+- Streamlit
+- Scikit-learn
+- TF-IDF Vectorizer
+- Cosine Similarity
+- Natural Language Processing (NLP)
+
+## Project Structure
+
+```text
+project_python_chatbot/
+│
+├── app.py
+├── chatbot.py
+├── knowledge_base.py
+├── requirements.txt
+└── README.md
+```
+
+## Installation and Setup
+
+### Step 1: Clone Repository
+
 ```bash
-python -m venv .venv
-# Windows:
-.venv\Scripts\activate
-# macOS/Linux:
-source .venv/bin/activate
+git clone https://github.com/Aakansha-s1/project_python_chatbot.git
+```
+
+### Step 2: Navigate to Project Folder
+
+```bash
+cd project_python_chatbot
+```
+
+### Step 3: Install Dependencies
+
+```bash
 pip install -r requirements.txt
 ```
 
-## Run
+### Step 4: Run Application
+
 ```bash
 streamlit run app.py
 ```
-Open the local URL shown in the terminal (usually http://localhost:8501).
 
-## How it works
-1. A user types a Python question.
-2. The question and stored questions are converted into TF-IDF vectors.
-3. Cosine similarity finds the closest knowledge-base question.
-4. The chatbot returns its associated answer if the match is strong enough.
+### Step 5: Open Dashboard
 
-## Extend it
-Add more question-answer pairs to `knowledge_base.py`. Keep questions clear and answers accurate. This starter chatbot retrieves prepared answers; it is not a generative AI model.
+Open your browser and visit:
+
+http://localhost:8501
+
+## How It Works
+
+1. User enters a Python-related question.
+2. The chatbot converts the question into numerical features using TF-IDF.
+3. Cosine Similarity compares the question with stored questions.
+4. The closest matching question is selected.
+5. The chatbot displays the corresponding answer.
+6. If no suitable match is found, a fallback response is displayed.
+
+## Example Questions
+
+- What is Python?
+- What are Python variables?
+- What is a function?
+- What is OOP?
+- What is inheritance?
+- What is a Python dictionary?
+- What is exception handling?
+- What is the difference between a list and a tuple?
+
+## Project Objective
+
+To develop an interactive Python programming assistant that helps beginners understand basic Python concepts through a question-answering system.
+
+## Future Enhancements
+
+- Integration with advanced AI language models.
+- Expansion of the Python knowledge base.
+- Voice-based question input.
+- Support for multiple programming languages.
+- Improved natural language understanding.
+
+## Author
+
+**Aakansha**
+
+GitHub: [Aakansha-s1](https://github.com/Aakansha-s1)
+
+Project Repository: [Personal Python Chatbot](https://github.com/Aakansha-s1/project_python_chatbot)
+
+Live Application: [Try Chatbot](https://projectpythonchatbot-mpefkxyr4t9p4y83jdsxkd.streamlit.app/)
+
+---
+
+** If you find this project useful, don't forget to star the repository!
